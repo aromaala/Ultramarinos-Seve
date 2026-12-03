@@ -1,0 +1,322 @@
+<!-- El documento tendrá estructura HTML5 completa, idioma español, codificación UTF-8,
+viewport, título de pestaña y metadescripción. Organiza el contenido mediante cabecera,
+contenido principal y pie de página. -->
+
+<!DOCTYPE html>     <!-- Declaramos HTML5 -->
+<html lang="es">        <!-- Indicar que el idioma de la página es español. -->
+    <head>
+        <meta charset="UTF-8">      <!-- Utilizar codificación UTF-8. -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">      <!-- Incluir la configuración viewport adecuada para dispositivos móviles. -->
+        <title>Ultramarinos Seve</title>     <!-- Título de la pestaña -->
+        <meta name="description" content="Ultramarinos Seve, tienda de alimentación y
+        productos del hogar. Descubre nuestro catálogo, ofertas y horarios de apertura.">
+    </head>
+
+    <body>
+
+        <a href="#contenido">Saltar al contenido principal</a>
+
+        <!-- xxxxXX Cabecera XXxxxx -->
+        <header id = inicio>  <!-- Sección de cabecera con identificador para enlazar desde el pie de página. -->
+            <h1>Ultramarinos Seve</h1>  <!-- Incluye el título principal -->
+            <p>En un ultramarino hay de to'</p> <!-- una frase comercial original -->
+
+            <!-- menú mediante lista de enlaces internos -->
+            <nav>   <!-- Al principio de la página incorpora un enlace para saltar directamente al contenido principal. -->
+                
+                <ul>
+                    <li><a href="#historia">Nuestra historia</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#ofertas">Ofertas especiales</a></li>
+                    <li><a href="#horarios">Horarios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+
+        </header>
+
+        <!-- xxxxXX Contenido principal XXxxxx -->
+
+        <main id = "contenido">  
+            
+            <p>Bienvenido a Ultramarinos Seve, donde puedes comprar desde un fosquito hasta un percebe </p>
+            
+            <!-- Nuestra historia -->
+
+            <section id="historia">
+                <h2> Nuestra historia </h2>
+
+                <p>
+                    <strong>Ultramarinos Seve</strong> abrió sus puertas
+                    en 1987, cuando Seve decidió convertir su pequeño
+                    local en el supermercado de confianza del barrio.
+                    Desde entonces, el establecimiento ha sobrevivido
+                    a varias crisis económicas, a la llegada de las
+                    grandes cadenas y a tres intentos fallidos de
+                    modernizar la caja registradora. Su filosofía
+                    sigue siendo la misma: ofrecer productos de
+                    calidad a precios razonables y mantener las
+                    tradiciones del comercio de proximidad.
+                </p>
+
+                <p>
+                    En Ultramarinos Seve creemos que
+                    <em>el cliente siempre tiene la razón</em>,
+                    aunque Seve se reserva el derecho a discutirla
+                    educadamente. Nuestra atención es cercana,
+                    personalizada y sin prisas, especialmente
+                    cuando alguien pregunta por los tomates.
+                    Aquí conocemos a nuestros clientes por su
+                    nombre, recordamos sus compras habituales
+                    y, si hay confianza, hasta les fiamos el pan.
+                    Eso sí, Seve tiene buena memoria.
+                </p>
+
+                <figure>                
+                    <img src="imagenes/ultramarinos-seve.jpg"
+                        alt="Fachada de Ultramarinos Seve,
+                        una tienda tradicional de barrio
+                        con productos expuestos en la entrada">
+
+                    <figcaption>
+                        Ultramarinos Seve: alimentando al barrio
+                        desde 1987 y apuntando las deudas desde 1988.
+                    </figcaption>
+                </figure>
+            </section>
+            <!-- Catálogo de productos -->  
+
+            <section id="productos"> <!-- Sección con identificador para enlazar desde el menú. -->
+                <h2>Catálogo de productos</h2>
+                
+                <!-- CATEGORÍA 1: PAN Y BOLLERÍA -->
+                <article>
+                    <h3>Pan y bollería</h3>     <!-- Subtítulo --> 
+
+                    <img src="imagenes/pan.jpg"    
+                        alt="Selección de pan y bollería artesanal"
+                        width="200">    <!-- Imágen -->
+
+                    <p>     <!-- Descripción -->
+                        Pan recién hecho, barras crujientes,
+                        magdalenas y bollería tradicional.
+                        Perfectos para desayunar o para
+                        comerte media barra antes de llegar a casa.
+                    </p>
+
+                    <p><strong>Precio orientativo:</strong> Desde 0,80 €</p>
+                </article>
+
+            <!-- CATEGORÍA 2: FRUTAS Y VERDURAS -->
+                <article>
+                    <h3>Frutas y verduras</h3>     <!-- Subtítulo -->
+
+                    <img src="imagenes/frutas.jpg"
+                        alt="Frutas y verduras frescas"
+                        width="200">        <!-- Imágen -->
+
+                    <p>     <!-- Descripción -->
+                        Frutas y verduras frescas seleccionadas
+                        con cariño. Tenemos tomates, lechugas,
+                        manzanas y muchas más opciones.
+                        Seve garantiza que las frutas no hablan,
+                        aunque algunas peras parecen tener
+                        personalidad propia.
+                    </p>
+
+                    <p><strong>Precio orientativo:</strong> Desde 1,50 €/kg</p>
+                </article>
+
+            <!-- CATEGORÍA 3: CONSERVAS Y ALIMENTACIÓN -->
+                <article>
+                    <h3>Conservas y alimentación</h3>    <!-- Subtítulo -->
+
+                    <img src="imagenes/conservas.jpg"
+                        alt="Variedad de conservas y alimentos"
+                        width="200">        <!-- Imágen -->
+
+                    <p>     <!-- Descripción -->
+                        Conservas, legumbres, arroz, pasta
+                        y productos básicos para tu despensa.
+                        Ideales para esos días en los que
+                        cocinar parece una actividad de
+                        alto riesgo.
+                    </p>
+
+                    <p><strong>Precio orientativo:</strong> Desde 1,20 €</p>
+                </article>
+
+            <!-- CATEGORÍA 4: LIMPIEZA Y HOGAR -->
+                <article>
+                    <h3>Limpieza y hogar</h3>     <!-- Subtítulo -->
+
+                    <img src="imagenes/limpieza.jpg"
+                        alt="Productos de limpieza para el hogar"
+                        width="200">        <!-- Imágen -->
+
+                    <p>     <!-- Descripción -->
+                        Detergentes, estropajos, limpiadores
+                        y todo lo necesario para mantener
+                        tu casa reluciente.
+                        No podemos limpiar por ti, pero
+                        podemos venderte las herramientas
+                        para que no tengas excusas.
+                    </p>
+
+                    <p><strong>Precio orientativo:</strong> Desde 1,75 €</p>
+                </article>
+                
+                <h3>Artículos disponibles</h3>
+                <ul> <!-- Lista desordenada: normalmente se presenta con viñetas. -->
+                    <li>Manzana</li>
+                    <li>Barra de pan</li>
+                    <li>Cerveza de litro</li>
+                    <li>Estropajo</li>
+                    <li>Clinex</li>
+                </ul> <!-- Cierra la lista. -->
+
+                <h3>Artículos más vendidos</h3>
+                <ol start="1"> <!-- Lista ordenada, empieza en 1 -->
+                    <li>Clinex</li>
+                    <li>Barra de pan</li>
+                    <li>Cerveza de litro</li>
+                </ol>
+
+            </section>
+            
+
+            <!-- Ofertas especiales -->
+
+            <section id="ofertas"> <!-- Sección con identificador para enlazar desde el menú. -->
+                <h2>Ofertas especiales</h2>
+
+                <p>Barra de pan: <del>1,20 €</del> <strong>0,80 €</strong></p>
+
+                <p>Tomates (1 kg): <del>2,99 €</del> <strong>1,99 €</strong></p>
+
+                <p>Detergente (2 L): <del>5,50 €</del> <strong>3,99 €</strong></p>
+
+                <aside>
+                    <h3>¡Promoción especial!</h3>
+                    <p>Los viernes, por compras superiores a 20 €, ¡te regalamos una cerveza de litro!</p>
+                    <em>Solo de chipis</em>
+                </aside>
+            </section>
+
+            <!-- Horarios de apertura -->
+
+            <section id="horarios">
+                <h2>Horarios de apertura</h2>
+                <table>
+                    <caption>Horario semanal</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Día</th>
+                            <th scope="col">Mañana</th>
+                            <th scope="col">Tarde</th>
+                        </tr>
+                    </thead>
+
+                    <tbody><!-- Cuerpo de la tabla -->
+                        <tr>
+                            <th scope="row">Lunes</th>
+                            <td> 10:00 - 15:00</td> <td> 16:00 - 20:00</td>
+                        </tr>
+                        <tr>
+                            <th scope="row" >Martes</th>
+                            <td> 10:00 - 15:00</td> <td> 16:00 - 20:00</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Miércoles</th>
+                            <td> 10:00 - 15:00</td> <td> 16:00 - 20:00</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Jueves</th>
+                            <td> 10:00 - 15:00</td> <td> 16:00 - 20:00</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Viernes</th>
+                            <td> 10:00 - 15:00</td> <td> 16:00 - 20:00</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Sábado</th>
+                            <td> 10:00 - 16:00</td> <td> Cerrado</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Domingo</th>
+                            <td>Cerrado</td> <!-- Referencia a la mañana -->
+                            <td>Cerrado</td> <!-- Referencia a la tarde -->
+                        </tr>
+                    </tbody>
+                </table>
+            </section> <br> <br> <!-- Salto de línea -->
+
+            <!-- Formulario de contacto -->
+
+            <section id ="contacto">
+                <h2>Formulario de contacto</h2>
+                <form action="#" method="post">
+                    <fieldset>
+                        <legend>Datos personales</legend>
+                        
+                        <label for="nombre">Nombre completo:</label>
+                        <input type="text" id="nombre" name="nombre" required>
+
+                        <label for="email">Correo electrónico:</label>
+                        <input type="email" id="email" name="email" required>
+                    </fieldset> <br> <!-- Salto de línea -->
+
+                    <fieldset>
+                        <legend>Consulta</legend>
+                        
+                        <label for="motivo">Motivo de la consulta:</label>
+                        <select id="motivo" name="motivo de la consulta" required>
+                            <option value="">Seleccione un motivo</option>
+                            <option value="pedido">Realización de pedido</option>
+                            <option value="anulacionPedido">Anulación de pedido</option>
+                            <option value="reclamacion">Reclamación</option>
+                            <option value="sugerencia">Sugerencia</option>
+                        </select> <br> <br> <!-- Salto de línea -->
+
+                        <label for="mensaje">Mensaje:</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" minlength="15" required></textarea> <br> <br> <!-- Salto de línea -->
+
+                        <span>Preferencia de contacto:</span>
+                        <label>
+                            <input type="radio" name="contacto" value="telefono">
+                            Teléfono
+                        </label> 
+
+                        <label>
+                            <input type="radio" name="contacto" value="email">
+                            Correo electrónico
+                        </label> <br> <br> <!-- Salto de línea -->
+                        
+                        <label for="interes">¿Le gustaría recibir notificaciones con promociones?:</label> <!-- Interés comercial -->
+                        <input type="checkbox" id="interes" name="interes" value="interes"> <br> <br> <!-- Salto de línea -->
+
+                        <label for="valoracion">Valoración:</label>
+                        <input type="number" id="valoracion" name="valoracion" min="1" max="5" step="1"> <br> <br> <!-- Salto de línea -->
+
+                        <label for="fecha">Selecciona una fecha para la recogida o cancelación del pedido:</label>
+                        <input type="date" id="fecha" name="fecha"> <br> <br> <!-- Salto de línea -->
+
+                        <button type="submit">Enviar</button>
+                        <button type="reset">Limpiar formulario</button> <br> <br> <!-- Salto de línea -->
+
+                    </fieldset>
+                </form>
+            </section>
+        </main>
+
+
+        <!-- xxxxXX Pie de página XXxxxx -->
+
+        <footer>
+            <p>2026 Ultramarinos Seve. Todos los derechos reservados. Proyecto educativo.</p>
+            <a href="#inicio">Volver al inicio</a>
+            <a href="mailto:info@ultramarinosseve.com">info@ultramarinosseve.com</a>
+            <a href="tel:+34123456789">+34 123 456 789</a>
+        </footer>
+    </body>
+</html>
